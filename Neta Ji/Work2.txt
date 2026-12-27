@@ -1,0 +1,13 @@
+In case of the second Fish Dataset:
+We have 7 different varities of fish to predict
+We can manuover them into 7 yes/no questions using logistic regression
+We compute the sigmoid score(output of sigmoid) from all 7 models and pick the highest one
+
+So our approach : 
+1) Train 7 independent binary models:
+
+2) Model 1: Is it a Bream? 
+   Model 2: Is it a Perch? 
+   Models 3–7: Same thing for Roach, Pike, Smelt, Parkki, and Whitefish.
+
+3) Predict by picking the most confident model (Sigmoid Score) i.e., whichever model gives the highest score wins.
